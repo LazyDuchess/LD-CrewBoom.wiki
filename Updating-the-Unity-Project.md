@@ -12,11 +12,11 @@ Version 1.2.0 doesn't feature Auto-Updates, but you can update the project in th
 # Manual Updates
 If you're on a version older than 1.2.0 or simply wish to perform a manual update, you should head to the [Github Releases](https://github.com/LazyDuchess/LD-CrewBoom/releases) tab and download the desired `CrewBoom.Editor-(Version).zip` file.
 
-Simply extract this zip anywhere as normal and copy over your Characters and personal assets.
+Simply extract this zip anywhere as normal and copy over your Characters and user assets.
 
-# Personal Assets
+# User Assets
 When updating via the Editor, your project's `Assets` folder will be wiped clean, except for the `Characters` and `User` folders - these will remain untouched.
 
-Any personal files such as custom shaders or Characters you wish to keep should be put in these folders to avoid deletion.
+Any user files such as custom shaders or Characters you wish to keep should be put in these folders to avoid deletion.
 
 A special case is the `Dynamic Bones` folder - This folder won't be updated unless it's missing. This is so you can replace the stub scripts with working Dynamic Bones scripts, in case you own the package yourself.

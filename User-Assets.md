@@ -1,4 +1,4 @@
-When updating via the Editor, your project's Assets folder will be wiped clean, except for the `Characters` and `User` folders - these will remain untouched.
+When updating via the Editor, your project's `Assets` folder will be wiped clean, except for the `Characters` and `User` folders - these will remain untouched.
 
 The `User` folder isn't included in the project by default, you can create it yourself under `Assets/User`.
 

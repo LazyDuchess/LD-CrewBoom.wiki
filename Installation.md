@@ -11,3 +11,7 @@ Click "Open", wait for the project to load and you're good to go!
 The optional `CypherDances.zip` file will let you preview your characters' cypher dances in the editor if you choose to install it.
 
 Follow the instructions in the [Previewing Cypher Dances](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Previewing-Cypher-Dances) page to install it.
+
+# User Assets
+
+There are special folders reserved for any custom asset you might want to put into the project that will be unaffected by updates. Check out the [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/User-Assets) page to learn more.

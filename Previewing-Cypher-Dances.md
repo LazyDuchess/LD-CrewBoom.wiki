@@ -4,7 +4,7 @@ In the [Character Preview](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Chara
 
 These weren't included with the project as the uncompressed size of the animations was far too large (about 500mb)
 
-To make it show up, download the "CypherDances.zip" file from the [latest release on Github](https://github.com/LazyDuchess/LD-CrewBoom/releases).
+To make it show up, download the `CypherDances.zip` file from the [latest release on Github](https://github.com/LazyDuchess/LD-CrewBoom/releases).
 
 Once that's downloaded, using 7zip or any program that can extract zip archives extract the file into your LD CrewBoom Unity Project's root directory, where the Assets folder lives, should look something like this:
 
@@ -12,6 +12,6 @@ Once that's downloaded, using 7zip or any program that can extract zip archives 
 
 If the Unity Project was already open, restart it for the changes to take effect.
 
-This zip file adds the dance animations into your "Assets/User" folder, which as explained in [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project#user-assets) won't be removed or modified by updates so you will always have the Cypher Dance button available from now on.
+This zip file adds the dance animations into your `Assets/User` folder, which as explained in [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/User-Assets) won't be removed or modified by updates so you will always have the Cypher Dance button available from now on.
 
 ![image](https://github.com/LazyDuchess/LD-CrewBoom/assets/42678262/bb5f575e-b97d-409d-86d1-5c3831d6e69d)

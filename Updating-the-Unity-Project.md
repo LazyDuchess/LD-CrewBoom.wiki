@@ -14,11 +14,5 @@ If you're on a version older than 1.2.0 or simply wish to perform a manual updat
 
 Simply extract this zip anywhere as normal and copy over your Characters and user assets.
 
-# User Assets
-When updating via the Editor, your project's `Assets` folder will be wiped clean, except for the `Characters` and `User` folders - these will remain untouched.
-
-The `User` folder isn't included in the project by default, you can create it yourself under `Assets/User`.
-
-Any user files such as custom shaders or Characters you wish to keep should be put in these folders to avoid deletion.
-
-A special case is the `Dynamic Bones` folder - This folder won't be updated unless it's missing. This is so you can replace the stubbed scripts with working Dynamic Bones scripts, in case you own the package yourself.
+# Keeping assets between updates
+Check the [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project) page.

@@ -12,6 +12,6 @@ Once that's downloaded, using 7zip or any program that can extract zip archives 
 
 If the Unity Project was already open, restart it for the changes to take effect.
 
-This zip file adds the dance animations into your "Assets/User" folder, which as explained [here](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project#user-assets) won't be removed or modified by updates so you will always have the Cypher Dance button available from now on.
+This zip file adds the dance animations into your "Assets/User" folder, which as explained in [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project#user-assets) won't be removed or modified by updates so you will always have the Cypher Dance button available from now on.
 
 ![image](https://github.com/LazyDuchess/LD-CrewBoom/assets/42678262/bb5f575e-b97d-409d-86d1-5c3831d6e69d)

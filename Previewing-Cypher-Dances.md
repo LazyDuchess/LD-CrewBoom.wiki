@@ -2,6 +2,8 @@ In the [Character Preview](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Chara
 
 ![image](https://github.com/LazyDuchess/LD-CrewBoom/assets/42678262/5c73f9c6-8341-43df-9e9f-7cdea698d0f3)
 
+These weren't included with the project as the uncompressed size of the animations was far too large (about 500mb)
+
 To make it show up, download the "CypherDances.zip" file from the [latest release on Github](https://github.com/LazyDuchess/LD-CrewBoom/releases).
 
 Once that's downloaded, using 7zip or any program that can extract zip archives extract the file into your LD CrewBoom Unity Project's root directory, where the Assets folder lives, should look something like this:

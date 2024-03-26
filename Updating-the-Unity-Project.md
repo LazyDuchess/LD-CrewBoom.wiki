@@ -15,4 +15,4 @@ If you're on a version older than 1.2.0 or simply wish to perform a manual updat
 Simply extract this zip anywhere as normal and copy over your Characters and user assets.
 
 # Keeping assets between updates
-Check the [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project) page.
+Check the [User Assets](https://github.com/LazyDuchess/LD-CrewBoom/wiki/User-Assets) page.

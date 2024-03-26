@@ -5,3 +5,5 @@ The feature can be accessed by clicking on "Preview Character" when inspecting a
 ![image](https://github.com/LazyDuchess/LD-CrewBoom/assets/42678262/ae11a1cd-ad81-4e8c-8353-d949422c8f6f)
 
 ![image](https://github.com/LazyDuchess/LD-CrewBoom/assets/42678262/c385c567-1bae-40c8-abb1-6a02a0217302)
+
+Check out the [Previewing Cypher Dances](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Previewing-Cypher-Dances) page to find out how to make the "Cypher Dance" button show up.

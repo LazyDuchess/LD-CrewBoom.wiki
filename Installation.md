@@ -1,4 +1,4 @@
-After downloading the `CrewBoom.Editor` zip file, create a new folder for the project and extract the zip's contents into it.
+After downloading the `CrewBoom.Editor` zip file, create a new folder for the project and extract the zip's contents into it (LD CrewBoom does **NOT** go over the original CrewBoom)
 
 Open the Unity Hub, click on "Open" to add a new project and navigate to where you extracted the CrewBoom project:
 

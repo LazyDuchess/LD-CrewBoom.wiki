@@ -7,3 +7,5 @@ Now, the shader on the material defines whether it uses the game shader or a cus
 If you want a material to use the game shader, change its shader to "LD CrewBoom/Game Character"
 
 ![image](https://github.com/LazyDuchess/LD-CrewBoom/assets/42678262/43535725-f0db-4bb2-9614-8cb4e84c8afd)
+
+This shader has significantly less features than the other included ones, but closely represents what you will see in-game using the Game Shader.

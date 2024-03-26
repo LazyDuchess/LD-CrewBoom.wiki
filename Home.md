@@ -4,7 +4,7 @@ For general CrewBoom documentation, check out the [CrewBoom Wiki](https://github
 
 ***
 
-# Getting Started
+## Getting Started
 
-## [Installation](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Installation)
-## [Updating the Unity Project](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project)
+### [Installation](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Installation)
+### [Updating the Unity Project](https://github.com/LazyDuchess/LD-CrewBoom/wiki/Updating-the-Unity-Project)
